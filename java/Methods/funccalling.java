@@ -3,7 +3,7 @@ public class funccalling {
     {
         harsh();
         me();
-        System.out.println("I am goig to do DSA till march");
+        System.out.println("I am going to do DSA till march");
     }
     public static void harsh(){
         System.out.println("You can do it buddy");
