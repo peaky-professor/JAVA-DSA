@@ -111,14 +111,16 @@ Click any folder below to see the programs inside `java/`:
 ## 🚀 How to Run Locally
 
 1. **Clone the repository**
+
    ```bash
-   git clone [https://github.com/peaky-professor/JAVA-DSA.git](https://github.com/peaky-professor/JAVA-DSA.git)
-   cd JAVA-DSA
-2. ***Navigate to any topic folder***
-   compile and run
+   git clone https://github.com/peaky-professor/JAVA-DSA.git
+2. ***Navigate to any topic folder, compile, and run**
+
+   '''bash
    cd "java/loops of java"
    javac reversal.java
     java reversal
+   '''
 
 💡 Note: Make sure JDK is installed (java -version). Run the compiled class name without .java.
 
