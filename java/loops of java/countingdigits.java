@@ -9,7 +9,6 @@ n=sc.nextInt();
  for (n=1;n!=0;n/=10)
  {
     count++;
-        System.out.println("your dgits of number is" +count);
     }
     sc.close();
     }
